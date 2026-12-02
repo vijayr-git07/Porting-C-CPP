@@ -8,6 +8,11 @@
  #define COMMAND_HANDLER_H
  #include <stdint.h>
  #include <stddef.h>
+
+ #ifdef __cplusplus
+ extern "C" {
+ #endif
+
  #define CMD_INVALID   (0xFFU)
  #define CMD_MIN       (0U)
  #define CMD_MAX       (5U)
@@ -19,5 +24,8 @@
  } CmdState_t;
  uint8_t CommandHandler_PollCommand(uint8_t *cmd_out);
 
- #endif /* COMMAND_HANDLER_H */
+ #ifdef __cplusplus
+ }
+ #endif
 
+ #endif /* COMMAND_HANDLER_H */

@@ -7,6 +7,11 @@
  #ifndef POSITION_SENSING_H
  #define POSITION_SENSING_H
  #include <stdint.h>
+
+ #ifdef __cplusplus
+ extern "C" {
+ #endif
+
  #define FLAP_POSITION_NUM   (6U) /* 0 to 5 */
  #define FLAP_POSITION_INVALID (0xFFU)
  typedef struct
@@ -20,5 +25,8 @@
  uint8_t PositionSensing_IsValid(void);
  uint8_t PositionSensing_IsAtTarget(uint8_t target);
 
- #endif /* POSITION_SENSING_H */
+ #ifdef __cplusplus
+ }
+ #endif
 
+ #endif /* POSITION_SENSING_H */
